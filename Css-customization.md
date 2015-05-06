@@ -13,4 +13,4 @@ ParamQuery Select has 5 important classes against which the css rules can be wri
 5) .pq-select-popup-cont: This is the class assigned to outermost popup div which is responsible for displaying dropdown shadow and popup borders.
 
 
-Please see the pqselect.dev.css file to see example implementation of the styles associated with the above classes and get more ideas.
+Please dig into the pqselect.dev.css file to see example implementation of the styles associated with the above classes and explore more ideas.
